@@ -1,0 +1,1 @@
+console.log(Math.min(5, 10, 2, 8));
